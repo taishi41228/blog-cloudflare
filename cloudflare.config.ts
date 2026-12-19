@@ -2,7 +2,7 @@ import { bindings, defineConfig, exports, triggers } from "cf/config";
 
 export default defineConfig({
 	worker: {
-		name: "my-emdash",
+		name: "my-tiyk-emdash",
 		compatibilityDate: "2026-02-24",
 		compatibilityFlags: ["nodejs_compat"],
 		entrypoint: "./src/worker.ts",
