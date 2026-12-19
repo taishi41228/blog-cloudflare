@@ -21,7 +21,7 @@ export default defineConfig({
 				name: "my-emdash-site",
 			}),
 			MEDIA: bindings.r2({
-				name: "my-emdash-media",
+				name: "my-emdash-disc",
 			}),
 			EMDASH_ROOMS: bindings.durableObject({
 				worker: "my-emdash-site",
