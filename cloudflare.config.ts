@@ -3,7 +3,7 @@ import { bindings, defineConfig, exports, triggers } from "cf/config";
 export default defineConfig({
 	worker: {
 		name: "my-tiyk-emdash",
-		compatibilityDate: "2026-02-24",
+		compatibilityDate: "2026-09-24",
 		compatibilityFlags: ["nodejs_compat"],
 		entrypoint: "./src/worker.ts",
 		// Site imports and exports need Workers Paid; Free's 10 ms CPU limit is unsuitable for media hashing.
